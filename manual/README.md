@@ -2,7 +2,7 @@
 
 What every folder and file in this repo does. Configuration and usage examples are in [../../README.md](../README.md). This page describes the code.
 
-Written 2026-11-16, guide sections added 2026-11-17, against branch `main`.
+Written 2026-11-16, guide sections added 2026-11-17, against branch `master` (renamed from `main` on 2026-12-12).
 
 ## What the repo is
 
